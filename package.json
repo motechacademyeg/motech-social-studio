@@ -1,0 +1,13 @@
+{
+  "name": "motech-social-studio",
+  "version": "1.0.0",
+  "description": "Arabic-first social image studio in the browser — ready sizes, RTL text, gradients, logo and PNG/JPG export. Zero dependencies.",
+  "type": "module",
+  "license": "MIT",
+  "author": "Mo Tech",
+  "scripts": {
+    "test": "node --test",
+    "start": "python3 -m http.server 8080"
+  },
+  "files": ["index.html", "app.js", "editor.js", "README.md", "README.en.md", "LICENSE"]
+}
